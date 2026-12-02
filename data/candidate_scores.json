@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "etf_weights": {
     "diversification": 0.2,
     "leadership": 0.4,
     "regime_fit": 0.25,
     "timing": 0.15
   },
-  "generated_at": "2026-12-01T11:00:08Z",
+  "generated_at": "2026-12-02T17:39:28Z",
   "regime": "DATA_FAILURE",
   "scores": [
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "cash_proxy",
       "data_quality_multiplier": 0.55,
       "diversification_score": 0.0,
@@ -29,7 +29,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -48,7 +48,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "benchmark",
       "data_quality_multiplier": 0.55,
       "diversification_score": 0.0,
@@ -67,54 +67,73 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.9,
       "diversification_score": 0.0,
       "explanations": [
         "leadership and relative-strength inputs are supportive"
       ],
-      "final_score": 0.5149,
+      "final_score": 0.49552,
       "information_score": 0.45,
       "investable_flag": true,
-      "leadership_score": 0.75704,
+      "leadership_score": 0.71859,
       "regime_fit_score": 0.0,
       "risk_penalty": 0.03,
       "symbol": "AAPL",
       "timing_multiplier": 1.0,
-      "timing_score": 0.75,
+      "timing_score": 0.7,
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.9,
       "diversification_score": 0.0,
       "explanations": [
         "leadership and relative-strength inputs are supportive"
       ],
-      "final_score": 0.44133,
+      "final_score": 0.4506,
       "information_score": 0.45,
       "investable_flag": true,
-      "leadership_score": 0.63403,
+      "leadership_score": 0.66722,
       "regime_fit_score": 0.0,
-      "risk_penalty": 0.06484,
+      "risk_penalty": 0.0645,
       "symbol": "AMZN",
       "timing_multiplier": 1.0,
       "timing_score": 0.7,
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
+      "asset_type": "etf",
+      "data_quality_multiplier": 1.0,
+      "diversification_score": 0.95046,
+      "explanations": [
+        "ETF adds diversification versus anchors/current book"
+      ],
+      "final_score": 0.3822,
+      "information_score": 0.0,
+      "investable_flag": true,
+      "leadership_score": 0.29608,
+      "regime_fit_score": 0.1,
+      "risk_penalty": 0.05632,
+      "symbol": "ARKK",
+      "timing_multiplier": 1.0,
+      "timing_score": 0.7,
+      "wait_flag": false
+    },
+    {
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.55,
-      "diversification_score": 0.88158,
+      "diversification_score": 0.89926,
       "explanations": [
         "leadership and relative-strength inputs are supportive",
         "ETF adds diversification versus anchors/current book",
         "data quality flag: synthetic"
       ],
-      "final_score": 0.34227,
+      "final_score": 0.34421,
       "information_score": 0.0,
       "investable_flag": true,
       "leadership_score": 0.78996,
@@ -126,16 +145,16 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.55,
-      "diversification_score": 0.88911,
+      "diversification_score": 0.89433,
       "explanations": [
         "leadership and relative-strength inputs are supportive",
         "ETF adds diversification versus anchors/current book",
         "data quality flag: synthetic"
       ],
-      "final_score": 0.33619,
+      "final_score": 0.33676,
       "information_score": 0.0,
       "investable_flag": true,
       "leadership_score": 0.79611,
@@ -147,16 +166,16 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.55,
-      "diversification_score": 0.77297,
+      "diversification_score": 0.76776,
       "explanations": [
         "leadership and relative-strength inputs are supportive",
         "ETF adds diversification versus anchors/current book",
         "data quality flag: synthetic"
       ],
-      "final_score": 0.32942,
+      "final_score": 0.32882,
       "information_score": 0.0,
       "investable_flag": true,
       "leadership_score": 0.69581,
@@ -168,35 +187,16 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
-      "asset_type": "etf",
-      "data_quality_multiplier": 1.0,
-      "diversification_score": 0.93284,
-      "explanations": [
-        "ETF adds diversification versus anchors/current book"
-      ],
-      "final_score": 0.32767,
-      "information_score": 0.0,
-      "investable_flag": true,
-      "leadership_score": 0.20475,
-      "regime_fit_score": 0.1,
-      "risk_penalty": 0.05579,
-      "symbol": "ARKK",
-      "timing_multiplier": 1.0,
-      "timing_score": 0.6,
-      "wait_flag": false
-    },
-    {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.55,
-      "diversification_score": 0.89874,
+      "diversification_score": 0.88641,
       "explanations": [
         "leadership and relative-strength inputs are supportive",
         "ETF adds diversification versus anchors/current book",
         "data quality flag: synthetic"
       ],
-      "final_score": 0.30648,
+      "final_score": 0.30512,
       "information_score": 0.0,
       "investable_flag": true,
       "leadership_score": 0.61871,
@@ -208,7 +208,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.495,
       "diversification_score": 0.0,
@@ -228,7 +228,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.495,
       "diversification_score": 0.0,
@@ -248,7 +248,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.495,
       "diversification_score": 0.0,
@@ -267,15 +267,15 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.55,
-      "diversification_score": 0.82711,
+      "diversification_score": 0.84122,
       "explanations": [
         "ETF adds diversification versus anchors/current book",
         "data quality flag: synthetic"
       ],
-      "final_score": 0.2501,
+      "final_score": 0.25173,
       "information_score": 0.0,
       "investable_flag": true,
       "leadership_score": 0.28787,
@@ -287,7 +287,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.495,
       "diversification_score": 0.0,
@@ -306,7 +306,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.495,
       "diversification_score": 0.0,
@@ -325,26 +325,26 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.9,
       "diversification_score": 0.0,
       "explanations": [
         "risk penalty reduced score"
       ],
-      "final_score": 0.2266,
+      "final_score": 0.23395,
       "information_score": 0.45,
       "investable_flag": true,
-      "leadership_score": 0.28766,
+      "leadership_score": 0.45426,
       "regime_fit_score": 0.0,
-      "risk_penalty": 0.25151,
+      "risk_penalty": 0.24133,
       "symbol": "AVGO",
-      "timing_multiplier": 1.05,
-      "timing_score": 0.9,
+      "timing_multiplier": 1.0,
+      "timing_score": 0.7,
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.495,
       "diversification_score": 0.0,
@@ -363,7 +363,26 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
+      "asset_type": "stock",
+      "data_quality_multiplier": 0.9,
+      "diversification_score": 0.0,
+      "explanations": [
+        "risk penalty reduced score"
+      ],
+      "final_score": 0.15483,
+      "information_score": 0.45,
+      "investable_flag": true,
+      "leadership_score": 0.54138,
+      "regime_fit_score": 0.0,
+      "risk_penalty": 0.35539,
+      "symbol": "AMD",
+      "timing_multiplier": 1.0,
+      "timing_score": 0.7,
+      "wait_flag": false
+    },
+    {
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -383,7 +402,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -403,7 +422,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -423,7 +442,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -443,7 +462,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -463,7 +482,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -483,7 +502,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -503,7 +522,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -523,7 +542,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -543,7 +562,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -563,7 +582,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -583,7 +602,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -603,7 +622,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -623,7 +642,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -643,7 +662,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -663,7 +682,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -683,7 +702,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -703,7 +722,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -723,7 +742,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -743,7 +762,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -763,7 +782,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -783,7 +802,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -803,7 +822,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -823,7 +842,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -843,7 +862,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -863,7 +882,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "stock",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.0,
@@ -883,26 +902,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
-      "asset_type": "stock",
-      "data_quality_multiplier": 0.9,
-      "diversification_score": 0.0,
-      "explanations": [
-        "risk penalty reduced score"
-      ],
-      "final_score": 0.05379,
-      "information_score": 0.45,
-      "investable_flag": true,
-      "leadership_score": 0.28181,
-      "regime_fit_score": 0.0,
-      "risk_penalty": 0.36977,
-      "symbol": "AMD",
-      "timing_multiplier": 1.0,
-      "timing_score": 0.6,
-      "wait_flag": false
-    },
-    {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "benchmark",
       "data_quality_multiplier": 0.55,
       "diversification_score": 0.0,
@@ -921,7 +921,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -940,7 +940,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -959,7 +959,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -978,7 +978,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -997,7 +997,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1016,7 +1016,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1035,7 +1035,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1054,7 +1054,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1073,7 +1073,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1092,7 +1092,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1111,7 +1111,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1130,7 +1130,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1149,7 +1149,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1168,7 +1168,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1187,7 +1187,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1206,7 +1206,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1225,7 +1225,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1244,7 +1244,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1263,7 +1263,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1282,7 +1282,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1301,7 +1301,7 @@
       "wait_flag": false
     },
     {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "asset_type": "etf",
       "data_quality_multiplier": 0.25,
       "diversification_score": 0.5,
@@ -1334,10 +1334,10 @@
       "SPY",
       "AAPL",
       "AMZN",
+      "ARKK",
       "XLF",
       "XLE",
       "XLP",
-      "ARKK",
       "XBI"
     ]
   },

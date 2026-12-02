@@ -60976,7 +60976,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9768.3011,
+        "nav": 9768.301,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -61031,7 +61031,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9537.2391,
+        "nav": 9537.239,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -61141,7 +61141,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9521.0825,
+        "nav": 9521.0824,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -61416,7 +61416,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9720.0304,
+        "nav": 9720.0305,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -61526,7 +61526,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9712.1644,
+        "nav": 9712.1645,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -61691,7 +61691,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9552.1597,
+        "nav": 9552.1598,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -62131,7 +62131,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9749.9544,
+        "nav": 9749.9543,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -62296,7 +62296,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9796.7756,
+        "nav": 9796.7755,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -62351,7 +62351,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9717.769,
+        "nav": 9717.7691,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -62571,7 +62571,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9646.2348,
+        "nav": 9646.2349,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -62956,7 +62956,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9593.7319,
+        "nav": 9593.732,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -63176,7 +63176,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9786.8926,
+        "nav": 9786.8925,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -63561,7 +63561,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9970.9783,
+        "nav": 9970.9784,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -63616,7 +63616,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 10035.3215,
+        "nav": 10035.3216,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -64111,7 +64111,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9915.9312,
+        "nav": 9915.9311,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -64771,7 +64771,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9802.1489,
+        "nav": 9802.1488,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -65101,7 +65101,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 10011.503,
+        "nav": 10011.5029,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -65156,7 +65156,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9932.6986,
+        "nav": 9932.6985,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -65376,7 +65376,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9880.5666,
+        "nav": 9880.5667,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -67776,9 +67776,64 @@
       "watermarks": [
         "SYSTEMATIC_TEMPLATE_OUTPUT"
       ]
+    },
+    {
+      "benchmark_snapshot": {},
+      "candidate_score_summary": {},
+      "current_allocation": {},
+      "data_health": {
+        "identity_repair_symbols": [
+          "META:ticker_identity"
+        ],
+        "ok": true,
+        "source": "massive+secondary"
+      },
+      "date": "2026-12-01",
+      "execution_decision": "NO_TRADE",
+      "execution_reason": "Public production curve is a validated deterministic replay; no broker execution.",
+      "market_regime": "PRODUCTION",
+      "orders": [],
+      "portfolio_snapshot": {
+        "cash": null,
+        "last_rebalance_date": null,
+        "nav": 9706.6348,
+        "peak_nav": null,
+        "relative_drawdown_pct": 0.0
+      },
+      "rejected_etfs": [],
+      "risk_light": "GREEN",
+      "selected_etfs": [
+        {
+          "reasons": [
+            "production sleeve proxy"
+          ],
+          "score": null,
+          "symbol": "ETF_ROTATION"
+        }
+      ],
+      "systematic_decision": {
+        "decision": "VALIDATED_PRODUCTION_REPLAY",
+        "reason": "validated 40/20 production anchor replay"
+      },
+      "target_allocation": {
+        "DYNAMIC_ALLOCATOR": 0.35,
+        "QQQ": 0.2,
+        "SGOV": 0.05,
+        "SPY": 0.4
+      },
+      "top_stock_candidates": [
+        {
+          "final_score": null,
+          "symbol": "TOP_SCORE_BASKET"
+        }
+      ],
+      "universe_size": 0,
+      "watermarks": [
+        "SYSTEMATIC_TEMPLATE_OUTPUT"
+      ]
     }
   ],
-  "end_date": "2026-11-30",
+  "end_date": "2026-12-01",
   "equity_curve": [
     {
       "date": "2022-01-03",
@@ -72214,11 +72269,11 @@
     },
     {
       "date": "2026-06-04",
-      "equity": 9768.3011
+      "equity": 9768.301
     },
     {
       "date": "2026-06-05",
-      "equity": 9537.2391
+      "equity": 9537.239
     },
     {
       "date": "2026-06-08",
@@ -72226,7 +72281,7 @@
     },
     {
       "date": "2026-06-09",
-      "equity": 9521.0825
+      "equity": 9521.0824
     },
     {
       "date": "2026-06-10",
@@ -72246,7 +72301,7 @@
     },
     {
       "date": "2026-06-16",
-      "equity": 9720.0304
+      "equity": 9720.0305
     },
     {
       "date": "2026-06-17",
@@ -72254,7 +72309,7 @@
     },
     {
       "date": "2026-06-18",
-      "equity": 9712.1644
+      "equity": 9712.1645
     },
     {
       "date": "2026-06-22",
@@ -72266,7 +72321,7 @@
     },
     {
       "date": "2026-06-24",
-      "equity": 9552.1597
+      "equity": 9552.1598
     },
     {
       "date": "2026-06-25",
@@ -72298,7 +72353,7 @@
     },
     {
       "date": "2026-07-07",
-      "equity": 9749.9544
+      "equity": 9749.9543
     },
     {
       "date": "2026-07-08",
@@ -72310,11 +72365,11 @@
     },
     {
       "date": "2026-07-10",
-      "equity": 9796.7756
+      "equity": 9796.7755
     },
     {
       "date": "2026-07-13",
-      "equity": 9717.769
+      "equity": 9717.7691
     },
     {
       "date": "2026-07-14",
@@ -72330,7 +72385,7 @@
     },
     {
       "date": "2026-07-17",
-      "equity": 9646.2348
+      "equity": 9646.2349
     },
     {
       "date": "2026-07-20",
@@ -72358,7 +72413,7 @@
     },
     {
       "date": "2026-07-28",
-      "equity": 9593.7319
+      "equity": 9593.732
     },
     {
       "date": "2026-07-29",
@@ -72374,7 +72429,7 @@
     },
     {
       "date": "2026-08-03",
-      "equity": 9786.8926
+      "equity": 9786.8925
     },
     {
       "date": "2026-08-04",
@@ -72402,11 +72457,11 @@
     },
     {
       "date": "2026-08-12",
-      "equity": 9970.9783
+      "equity": 9970.9784
     },
     {
       "date": "2026-08-13",
-      "equity": 10035.3215
+      "equity": 10035.3216
     },
     {
       "date": "2026-08-14",
@@ -72442,7 +72497,7 @@
     },
     {
       "date": "2026-08-26",
-      "equity": 9915.9312
+      "equity": 9915.9311
     },
     {
       "date": "2026-08-27",
@@ -72490,7 +72545,7 @@
     },
     {
       "date": "2026-09-14",
-      "equity": 9802.1489
+      "equity": 9802.1488
     },
     {
       "date": "2026-09-15",
@@ -72514,11 +72569,11 @@
     },
     {
       "date": "2026-09-22",
-      "equity": 10011.503
+      "equity": 10011.5029
     },
     {
       "date": "2026-09-23",
-      "equity": 9932.6986
+      "equity": 9932.6985
     },
     {
       "date": "2026-09-24",
@@ -72534,7 +72589,7 @@
     },
     {
       "date": "2026-09-29",
-      "equity": 9880.5666
+      "equity": 9880.5667
     },
     {
       "date": "2026-09-30",
@@ -72707,9 +72762,13 @@
     {
       "date": "2026-11-30",
       "equity": 9621.0478
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 9706.6348
     }
   ],
-  "generated_at": "2026-12-01T11:00:15Z",
+  "generated_at": "2026-12-02T17:39:40Z",
   "initial_train_end": "2021-12-31",
   "internal_variant_versions": {
     "ai_review": "2.0.1.b",
@@ -72744,7 +72803,7 @@
   },
   "public_curve": "production_Greenlight",
   "public_name": "Greenlight Trader",
-  "requested_end_date": "2026-11-30",
+  "requested_end_date": "2026-12-01",
   "research_windows": {
     "initial_train": [
       "2009-01-01",
@@ -72752,7 +72811,7 @@
     ],
     "investment_test": [
       "2022-01-03",
-      "2026-11-30"
+      "2026-12-01"
     ]
   },
   "rolling_training": {

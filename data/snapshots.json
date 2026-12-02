@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:00:08Z",
+  "generated_at": "2026-12-02T17:39:29Z",
   "snapshots": [
     {
       "benchmark_snapshot": {
@@ -5806,6 +5806,54 @@
         "XLF": 0.0885316,
         "XLP": 0.1367284,
         "XLV": 0.05598738
+      }
+    },
+    {
+      "benchmark_snapshot": {
+        "QQQ": {
+          "close": 64.6626,
+          "daily_return": 0.006474
+        },
+        "SPY": {
+          "close": 285.0591,
+          "daily_return": -0.008176
+        },
+        "verdict": {
+          "agent_led_add_value": false,
+          "beat_200DMA": false,
+          "beat_QQQ": false,
+          "beat_SPY": false,
+          "beat_VIX_strategy": false,
+          "greenlight_failed_simple_benchmarks": true,
+          "learned_beat_fixed": false
+        },
+        "watermark": "SYSTEMATIC_TEMPLATE_OUTPUT"
+      },
+      "cash": 64.3076,
+      "date": "2026-12-02",
+      "execution_decision": "DATA_HALT",
+      "market_regime": "DATA_FAILURE",
+      "nav": 2950.3188,
+      "risk_light": "BLACK",
+      "watermark": "SYSTEMATIC_TEMPLATE_OUTPUT",
+      "weights": {
+        "AAPL": 0.05423584,
+        "AMZN": 0.03237703,
+        "CASH": 0.02179683,
+        "COST": 0.00211439,
+        "GE": 0.00564623,
+        "JPM": 0.02255819,
+        "MSFT": 0.02349965,
+        "QQQ": 0.03319044,
+        "SGOV": 0.1152986,
+        "SPY": 0.26135773,
+        "TMO": 0.00325876,
+        "VRTX": 0.01081535,
+        "XBI": 0.0501766,
+        "XLE": 0.08243465,
+        "XLF": 0.08852918,
+        "XLP": 0.13672466,
+        "XLV": 0.05598585
       }
     }
   ],
