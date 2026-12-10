@@ -1,17 +1,17 @@
 {
-  "benchmark_equity": 2782.701318,
+  "benchmark_equity": 2759.949601,
   "cash": 64.307609,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "last_rebalance_date": "2026-11-05",
-  "nav": 2950.511918,
+  "nav": 2949.01672,
   "peak_nav": 5279.42036,
   "peak_relative_outperformance": 0.424387,
   "positions": {
     "AAPL": {
       "asset_type": "stock",
       "avg_price": 309.888526,
-      "market_price": 354.05,
-      "market_value": 161.316124,
+      "market_price": 352.27,
+      "market_value": 160.505101,
       "sector": null,
       "shares": 0.45563091,
       "theme": null
@@ -19,8 +19,8 @@
     "AMZN": {
       "asset_type": "stock",
       "avg_price": 266.083206,
-      "market_price": 259.43,
-      "market_value": 94.412606,
+      "market_price": 257.55,
+      "market_value": 93.72843,
       "sector": null,
       "shares": 0.36392324,
       "theme": null
@@ -153,25 +153,25 @@
     }
   },
   "realized_pnl": 148.324039,
-  "relative_drawdown_pct": 0.390825,
+  "relative_drawdown_pct": 0.386574,
   "watermark": "SYSTEMATIC_TEMPLATE_OUTPUT",
   "weights": {
-    "AAPL": 0.05467394,
-    "AMZN": 0.03199872,
-    "CASH": 0.02179541,
-    "COST": 0.00211425,
-    "GE": 0.00564586,
-    "JPM": 0.02255671,
-    "MSFT": 0.02349812,
-    "QQQ": 0.03318827,
-    "SGOV": 0.11529105,
-    "SPY": 0.26134063,
-    "TMO": 0.00325855,
-    "VRTX": 0.01081464,
-    "XBI": 0.05017332,
-    "XLE": 0.08242925,
-    "XLF": 0.08852339,
-    "XLP": 0.13671571,
-    "XLV": 0.05598218
+    "AAPL": 0.05442665,
+    "AMZN": 0.03178294,
+    "CASH": 0.02180646,
+    "COST": 0.00211532,
+    "GE": 0.00564872,
+    "JPM": 0.02256815,
+    "MSFT": 0.02351003,
+    "QQQ": 0.0332051,
+    "SGOV": 0.11534951,
+    "SPY": 0.26147313,
+    "TMO": 0.0032602,
+    "VRTX": 0.01082013,
+    "XBI": 0.05019876,
+    "XLE": 0.08247105,
+    "XLF": 0.08856827,
+    "XLP": 0.13678503,
+    "XLV": 0.05601057
   }
 }
