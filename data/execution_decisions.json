@@ -1,13 +1,13 @@
 {
   "execution_decision": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "decision": "DATA_HALT",
-    "drift": 0.88465049,
+    "drift": 0.88434747,
     "orders": [],
     "reason": "Risk light BLACK: no trading on failed/fallback data.",
-    "turnover": 0.8846504999999998
+    "turnover": 0.8843474699999998
   },
-  "generated_at": "2026-12-10T10:32:52Z",
+  "generated_at": "2026-12-11T11:38:00Z",
   "watermark": "SYSTEMATIC_TEMPLATE_OUTPUT",
   "watermarks": [
     "SYSTEMATIC_TEMPLATE_OUTPUT"
