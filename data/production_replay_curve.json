@@ -1,5 +1,5 @@
 {
-  "end_date": "2026-12-11",
+  "end_date": "2026-12-14",
   "equity_curve": [
     {
       "date": "2022-01-03",
@@ -4615,19 +4615,19 @@
     },
     {
       "date": "2026-06-04",
-      "equity": 9768.3011
+      "equity": 9768.3009
     },
     {
       "date": "2026-06-05",
-      "equity": 9537.2391
+      "equity": 9537.2392
     },
     {
       "date": "2026-06-08",
-      "equity": 9551.3646
+      "equity": 9551.3644
     },
     {
       "date": "2026-06-09",
-      "equity": 9521.0827
+      "equity": 9521.0825
     },
     {
       "date": "2026-06-10",
@@ -4635,11 +4635,11 @@
     },
     {
       "date": "2026-06-11",
-      "equity": 9554.0221
+      "equity": 9554.0219
     },
     {
       "date": "2026-06-12",
-      "equity": 9592.6303
+      "equity": 9592.6301
     },
     {
       "date": "2026-06-15",
@@ -4651,7 +4651,7 @@
     },
     {
       "date": "2026-06-17",
-      "equity": 9611.8003
+      "equity": 9611.8
     },
     {
       "date": "2026-06-18",
@@ -4659,11 +4659,11 @@
     },
     {
       "date": "2026-06-22",
-      "equity": 9690.3027
+      "equity": 9690.3026
     },
     {
       "date": "2026-06-23",
-      "equity": 9550.0
+      "equity": 9549.9999
     },
     {
       "date": "2026-06-24",
@@ -4683,7 +4683,7 @@
     },
     {
       "date": "2026-06-30",
-      "equity": 9750.2586
+      "equity": 9750.2585
     },
     {
       "date": "2026-07-01",
@@ -4691,7 +4691,7 @@
     },
     {
       "date": "2026-07-02",
-      "equity": 9736.8717
+      "equity": 9736.8716
     },
     {
       "date": "2026-07-06",
@@ -4699,7 +4699,7 @@
     },
     {
       "date": "2026-07-07",
-      "equity": 9749.9544
+      "equity": 9749.9543
     },
     {
       "date": "2026-07-08",
@@ -4711,7 +4711,7 @@
     },
     {
       "date": "2026-07-10",
-      "equity": 9796.7756
+      "equity": 9796.7755
     },
     {
       "date": "2026-07-13",
@@ -4743,11 +4743,11 @@
     },
     {
       "date": "2026-07-22",
-      "equity": 9656.9383
+      "equity": 9656.9382
     },
     {
       "date": "2026-07-23",
-      "equity": 9536.8081
+      "equity": 9536.808
     },
     {
       "date": "2026-07-24",
@@ -4759,11 +4759,11 @@
     },
     {
       "date": "2026-07-28",
-      "equity": 9593.732
+      "equity": 9593.7319
     },
     {
       "date": "2026-07-29",
-      "equity": 9458.6563
+      "equity": 9458.6562
     },
     {
       "date": "2026-07-30",
@@ -4771,7 +4771,7 @@
     },
     {
       "date": "2026-07-31",
-      "equity": 9656.1728
+      "equity": 9656.1727
     },
     {
       "date": "2026-08-03",
@@ -4779,11 +4779,11 @@
     },
     {
       "date": "2026-08-04",
-      "equity": 9953.4425
+      "equity": 9953.4424
     },
     {
       "date": "2026-08-05",
-      "equity": 9922.6372
+      "equity": 9922.6371
     },
     {
       "date": "2026-08-06",
@@ -4819,7 +4819,7 @@
     },
     {
       "date": "2026-08-18",
-      "equity": 9936.4591
+      "equity": 9936.459
     },
     {
       "date": "2026-08-19",
@@ -4827,7 +4827,7 @@
     },
     {
       "date": "2026-08-20",
-      "equity": 9865.7756
+      "equity": 9865.7755
     },
     {
       "date": "2026-08-21",
@@ -4835,7 +4835,7 @@
     },
     {
       "date": "2026-08-24",
-      "equity": 9887.6304
+      "equity": 9887.6303
     },
     {
       "date": "2026-08-25",
@@ -4843,7 +4843,7 @@
     },
     {
       "date": "2026-08-26",
-      "equity": 9915.9312
+      "equity": 9915.9311
     },
     {
       "date": "2026-08-27",
@@ -4851,7 +4851,7 @@
     },
     {
       "date": "2026-08-28",
-      "equity": 9918.7634
+      "equity": 9918.7633
     },
     {
       "date": "2026-08-31",
@@ -4863,7 +4863,7 @@
     },
     {
       "date": "2026-09-02",
-      "equity": 9871.9468
+      "equity": 9871.9467
     },
     {
       "date": "2026-09-03",
@@ -4879,11 +4879,11 @@
     },
     {
       "date": "2026-09-09",
-      "equity": 9810.8951
+      "equity": 9810.895
     },
     {
       "date": "2026-09-10",
-      "equity": 9760.9924
+      "equity": 9760.9923
     },
     {
       "date": "2026-09-11",
@@ -4891,7 +4891,7 @@
     },
     {
       "date": "2026-09-14",
-      "equity": 9802.1489
+      "equity": 9802.1488
     },
     {
       "date": "2026-09-15",
@@ -4899,7 +4899,7 @@
     },
     {
       "date": "2026-09-16",
-      "equity": 9707.2198
+      "equity": 9707.2197
     },
     {
       "date": "2026-09-17",
@@ -4907,11 +4907,11 @@
     },
     {
       "date": "2026-09-18",
-      "equity": 9829.5115
+      "equity": 9829.5114
     },
     {
       "date": "2026-09-21",
-      "equity": 9992.8843
+      "equity": 9992.8842
     },
     {
       "date": "2026-09-22",
@@ -4935,11 +4935,11 @@
     },
     {
       "date": "2026-09-29",
-      "equity": 9880.5667
+      "equity": 9880.5666
     },
     {
       "date": "2026-09-30",
-      "equity": 9865.262
+      "equity": 9865.2619
     },
     {
       "date": "2026-10-01",
@@ -4947,7 +4947,7 @@
     },
     {
       "date": "2026-10-02",
-      "equity": 9918.3992
+      "equity": 9918.3991
     },
     {
       "date": "2026-10-05",
@@ -4959,23 +4959,23 @@
     },
     {
       "date": "2026-10-07",
-      "equity": 10013.2343
+      "equity": 10013.2342
     },
     {
       "date": "2026-10-08",
-      "equity": 9969.6882
+      "equity": 9969.6881
     },
     {
       "date": "2026-10-09",
-      "equity": 10018.538
+      "equity": 10018.5379
     },
     {
       "date": "2026-10-12",
-      "equity": 10016.0096
+      "equity": 10016.0095
     },
     {
       "date": "2026-10-13",
-      "equity": 9991.9268
+      "equity": 9991.9267
     },
     {
       "date": "2026-10-14",
@@ -4983,7 +4983,7 @@
     },
     {
       "date": "2026-10-15",
-      "equity": 9946.3053
+      "equity": 9946.3052
     },
     {
       "date": "2026-10-16",
@@ -4991,23 +4991,23 @@
     },
     {
       "date": "2026-10-19",
-      "equity": 9868.9443
+      "equity": 9868.9442
     },
     {
       "date": "2026-10-20",
-      "equity": 9892.7689
+      "equity": 9892.7688
     },
     {
       "date": "2026-10-21",
-      "equity": 9946.2015
+      "equity": 9946.2014
     },
     {
       "date": "2026-10-22",
-      "equity": 9841.6773
+      "equity": 9841.6772
     },
     {
       "date": "2026-10-23",
-      "equity": 9777.5532
+      "equity": 9777.5531
     },
     {
       "date": "2026-10-26",
@@ -5015,7 +5015,7 @@
     },
     {
       "date": "2026-10-27",
-      "equity": 9894.5242
+      "equity": 9894.5241
     },
     {
       "date": "2026-10-28",
@@ -5027,19 +5027,19 @@
     },
     {
       "date": "2026-10-30",
-      "equity": 9757.0164
+      "equity": 9757.0163
     },
     {
       "date": "2026-11-02",
-      "equity": 9734.5272
+      "equity": 9734.5271
     },
     {
       "date": "2026-11-03",
-      "equity": 9751.7477
+      "equity": 9751.7476
     },
     {
       "date": "2026-11-04",
-      "equity": 9892.5112
+      "equity": 9892.5111
     },
     {
       "date": "2026-11-05",
@@ -5051,7 +5051,7 @@
     },
     {
       "date": "2026-11-09",
-      "equity": 9790.3678
+      "equity": 9790.3677
     },
     {
       "date": "2026-11-10",
@@ -5059,19 +5059,19 @@
     },
     {
       "date": "2026-11-11",
-      "equity": 9899.4593
+      "equity": 9899.4592
     },
     {
       "date": "2026-11-12",
-      "equity": 9862.8658
+      "equity": 9862.8657
     },
     {
       "date": "2026-11-13",
-      "equity": 9832.3549
+      "equity": 9832.3548
     },
     {
       "date": "2026-11-16",
-      "equity": 9665.2809
+      "equity": 9665.2808
     },
     {
       "date": "2026-11-17",
@@ -5079,7 +5079,7 @@
     },
     {
       "date": "2026-11-18",
-      "equity": 9573.5344
+      "equity": 9573.5343
     },
     {
       "date": "2026-11-19",
@@ -5087,11 +5087,11 @@
     },
     {
       "date": "2026-11-20",
-      "equity": 9091.4056
+      "equity": 9091.4055
     },
     {
       "date": "2026-11-23",
-      "equity": 9480.3549
+      "equity": 9480.3548
     },
     {
       "date": "2026-11-24",
@@ -5111,15 +5111,15 @@
     },
     {
       "date": "2026-12-01",
-      "equity": 9708.1215
+      "equity": 9708.1214
     },
     {
       "date": "2026-12-02",
-      "equity": 9721.4259
+      "equity": 9721.4258
     },
     {
       "date": "2026-12-03",
-      "equity": 9728.1147
+      "equity": 9728.1146
     },
     {
       "date": "2026-12-04",
@@ -5127,23 +5127,27 @@
     },
     {
       "date": "2026-12-07",
-      "equity": 9546.1392
+      "equity": 9546.1391
     },
     {
       "date": "2026-12-08",
-      "equity": 9584.7119
+      "equity": 9584.7118
     },
     {
       "date": "2026-12-09",
-      "equity": 9597.9904
+      "equity": 9597.9903
     },
     {
       "date": "2026-12-10",
-      "equity": 9337.4534
+      "equity": 9337.4533
     },
     {
       "date": "2026-12-11",
       "equity": 9363.7739
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 9270.0048
     }
   ],
   "extension": {
@@ -5151,130 +5155,130 @@
     "base_nav": 9757.3829,
     "data_health": {
       "endpoint_availability": {
-        "/v2/aggs/ticker/AAPL/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/AAPL/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:07Z",
-          "endpoint": "/v2/aggs/ticker/AAPL/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:05Z",
+          "endpoint": "/v2/aggs/ticker/AAPL/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/COST/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/COST/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:07Z",
-          "endpoint": "/v2/aggs/ticker/COST/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:06Z",
+          "endpoint": "/v2/aggs/ticker/COST/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/ETN/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/ETN/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:07Z",
-          "endpoint": "/v2/aggs/ticker/ETN/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:06Z",
+          "endpoint": "/v2/aggs/ticker/ETN/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/GE/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/GE/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:07Z",
-          "endpoint": "/v2/aggs/ticker/GE/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:06Z",
+          "endpoint": "/v2/aggs/ticker/GE/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/GOOGL/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/GOOGL/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:08Z",
-          "endpoint": "/v2/aggs/ticker/GOOGL/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:06Z",
+          "endpoint": "/v2/aggs/ticker/GOOGL/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/OCS/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/OCS/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:08Z",
-          "endpoint": "/v2/aggs/ticker/OCS/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:07Z",
+          "endpoint": "/v2/aggs/ticker/OCS/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/QQQ/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/QQQ/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:08Z",
-          "endpoint": "/v2/aggs/ticker/QQQ/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:07Z",
+          "endpoint": "/v2/aggs/ticker/QQQ/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/REGN/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/REGN/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:08Z",
-          "endpoint": "/v2/aggs/ticker/REGN/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:07Z",
+          "endpoint": "/v2/aggs/ticker/REGN/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/SGOV/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/SGOV/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:09Z",
-          "endpoint": "/v2/aggs/ticker/SGOV/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:07Z",
+          "endpoint": "/v2/aggs/ticker/SGOV/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/SPY/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/SPY/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:09Z",
-          "endpoint": "/v2/aggs/ticker/SPY/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:08Z",
+          "endpoint": "/v2/aggs/ticker/SPY/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/VRTX/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/VRTX/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:09Z",
-          "endpoint": "/v2/aggs/ticker/VRTX/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:08Z",
+          "endpoint": "/v2/aggs/ticker/VRTX/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/XLC/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/XLC/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:09Z",
-          "endpoint": "/v2/aggs/ticker/XLC/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:08Z",
+          "endpoint": "/v2/aggs/ticker/XLC/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/XLF/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/XLF/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:09Z",
-          "endpoint": "/v2/aggs/ticker/XLF/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:09Z",
+          "endpoint": "/v2/aggs/ticker/XLF/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/XLU/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/XLU/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:10Z",
-          "endpoint": "/v2/aggs/ticker/XLU/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:09Z",
+          "endpoint": "/v2/aggs/ticker/XLU/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/XLV/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/XLV/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:10Z",
-          "endpoint": "/v2/aggs/ticker/XLV/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:09Z",
+          "endpoint": "/v2/aggs/ticker/XLV/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
         },
-        "/v2/aggs/ticker/XLY/range/1/day/2026-06-02/2026-12-11": {
+        "/v2/aggs/ticker/XLY/range/1/day/2026-06-02/2026-12-14": {
           "available": false,
-          "checked_at": "2026-12-12T11:54:10Z",
-          "endpoint": "/v2/aggs/ticker/XLY/range/1/day/2026-06-02/2026-12-11",
+          "checked_at": "2026-12-15T16:06:09Z",
+          "endpoint": "/v2/aggs/ticker/XLY/range/1/day/2026-06-02/2026-12-14",
           "plan_dependent": false,
           "point_in_time_safe": true,
           "reason": "request_failed:HTTPError"
@@ -5306,9 +5310,9 @@
       "source": "massive+secondary",
       "synthetic": false
     },
-    "end_date": "2026-12-11",
+    "end_date": "2026-12-14",
     "method": "mark_to_market_current_allocation_until_next_full_replay",
-    "requested_end_date": "2026-12-11",
+    "requested_end_date": "2026-12-14",
     "symbols": [
       "AAPL",
       "COST",
@@ -5355,7 +5359,7 @@
     "nav": 9757.38286
   },
   "generated_at": "2026-06-09T17:39:18Z",
-  "point_count": 1286,
+  "point_count": 1287,
   "source_commit": "49a344a",
   "source_subject": "Launch Greenlight Trader",
   "start_date": "2022-01-03",

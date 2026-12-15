@@ -1,46 +1,46 @@
 {
-  "as_of": "2026-12-12",
-  "generated_at": "2026-12-12T11:54:06Z",
+  "as_of": "2026-12-15",
+  "generated_at": "2026-12-15T16:06:04Z",
   "regime": "DATA_FAILURE",
   "rejected_etfs": [
     {
       "reason": "regime_DATA_FAILURE_blocks_risk_etf",
-      "score": 0.43014,
-      "symbol": "IWM"
+      "score": 0.58908,
+      "symbol": "USMV"
+    },
+    {
+      "reason": "regime_DATA_FAILURE_blocks_risk_etf",
+      "score": 0.47923,
+      "symbol": "VLUE"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.39227,
-      "symbol": "IWC"
-    },
-    {
-      "reason": "score_below_threshold",
-      "score": 0.33747,
+      "score": 0.34275,
       "symbol": "XLF"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.3266,
-      "symbol": "XLP"
-    },
-    {
-      "reason": "score_below_threshold",
-      "score": 0.32612,
+      "score": 0.33515,
       "symbol": "XLE"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.29801,
+      "score": 0.32945,
+      "symbol": "XLP"
+    },
+    {
+      "reason": "score_below_threshold",
+      "score": 0.30637,
       "symbol": "XBI"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.27213,
+      "score": 0.27774,
       "symbol": "ARKK"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.26797,
+      "score": 0.25086,
       "symbol": "XLV"
     },
     {
@@ -66,6 +66,21 @@
     {
       "reason": "not_investable",
       "score": 0.04688,
+      "symbol": "IEF"
+    },
+    {
+      "reason": "not_investable",
+      "score": 0.04688,
+      "symbol": "IWC"
+    },
+    {
+      "reason": "not_investable",
+      "score": 0.04688,
+      "symbol": "IWM"
+    },
+    {
+      "reason": "not_investable",
+      "score": 0.04688,
       "symbol": "KRE"
     },
     {
@@ -87,16 +102,6 @@
       "reason": "not_investable",
       "score": 0.04688,
       "symbol": "TLT"
-    },
-    {
-      "reason": "not_investable",
-      "score": 0.04688,
-      "symbol": "USMV"
-    },
-    {
-      "reason": "not_investable",
-      "score": 0.04688,
-      "symbol": "VLUE"
     },
     {
       "reason": "not_investable",
@@ -140,19 +145,7 @@
     "ETF is rejected if it duplicates SPY/QQQ without useful exposure.",
     "ETF allocation is capped by config."
   ],
-  "selected_etfs": [
-    {
-      "category": "rates",
-      "reasons": [
-        "ETF adds diversification versus anchors/current book",
-        "earned dynamic ETF eligibility through score"
-      ],
-      "score": 0.55165,
-      "sector": "Rates",
-      "symbol": "IEF",
-      "theme": "Intermediate Treasuries"
-    }
-  ],
+  "selected_etfs": [],
   "watermark": "SYSTEMATIC_TEMPLATE_OUTPUT",
   "watermarks": [
     "SYSTEMATIC_TEMPLATE_OUTPUT"
