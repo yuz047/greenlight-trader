@@ -1,46 +1,36 @@
 {
-  "as_of": "2026-12-15",
-  "generated_at": "2026-12-15T16:06:04Z",
+  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T09:54:45Z",
   "regime": "DATA_FAILURE",
   "rejected_etfs": [
     {
-      "reason": "regime_DATA_FAILURE_blocks_risk_etf",
-      "score": 0.58908,
-      "symbol": "USMV"
-    },
-    {
-      "reason": "regime_DATA_FAILURE_blocks_risk_etf",
-      "score": 0.47923,
-      "symbol": "VLUE"
-    },
-    {
       "reason": "score_below_threshold",
-      "score": 0.34275,
+      "score": 0.34416,
       "symbol": "XLF"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.33515,
+      "score": 0.33514,
       "symbol": "XLE"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.32945,
+      "score": 0.32936,
       "symbol": "XLP"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.30637,
+      "score": 0.30652,
       "symbol": "XBI"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.27774,
+      "score": 0.30083,
       "symbol": "ARKK"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.25086,
+      "score": 0.25237,
       "symbol": "XLV"
     },
     {
@@ -102,6 +92,16 @@
       "reason": "not_investable",
       "score": 0.04688,
       "symbol": "TLT"
+    },
+    {
+      "reason": "not_investable",
+      "score": 0.04688,
+      "symbol": "USMV"
+    },
+    {
+      "reason": "not_investable",
+      "score": 0.04688,
+      "symbol": "VLUE"
     },
     {
       "reason": "not_investable",

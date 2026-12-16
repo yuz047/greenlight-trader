@@ -1,5 +1,5 @@
 Watermark: SYSTEMATIC_TEMPLATE_OUTPUT
-Generated-At: 2026-12-15T16:06:16Z
+Generated-At: 2026-12-16T09:54:57Z
 
 # Greenlight Trader Comparison Report
 
