@@ -1,11 +1,11 @@
 Watermark: SYSTEMATIC_TEMPLATE_OUTPUT
-Generated-At: 2026-12-19T01:27:11Z
+Generated-At: 2026-12-22T03:23:56Z
 
 # Greenlight Trader Comparison Report
 
-Production Greenlight total return: 0.901477
+Production Greenlight total return: 0.936211
 
-SPY total return: 0.603888
+SPY total return: 0.636728
 
 Verdict vs SPY: beat SPY.
 
