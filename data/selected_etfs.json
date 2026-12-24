@@ -1,36 +1,36 @@
 {
-  "as_of": "2026-12-23",
-  "generated_at": "2026-12-23T02:39:45Z",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-24T02:49:47Z",
   "regime": "DATA_FAILURE",
   "rejected_etfs": [
     {
       "reason": "regime_DATA_FAILURE_blocks_risk_etf",
-      "score": 0.42947,
+      "score": 0.43665,
       "symbol": "ARKK"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.34323,
+      "score": 0.34487,
       "symbol": "XLF"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.33459,
+      "score": 0.33606,
       "symbol": "XLE"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.32891,
+      "score": 0.32943,
       "symbol": "XLP"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.30513,
+      "score": 0.30556,
       "symbol": "XBI"
     },
     {
       "reason": "score_below_threshold",
-      "score": 0.25194,
+      "score": 0.25208,
       "symbol": "XLV"
     },
     {
