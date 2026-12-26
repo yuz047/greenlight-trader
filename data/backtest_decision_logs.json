@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:40:50Z",
+  "generated_at": "2026-12-26T02:28:00Z",
   "logs": [
     {
       "benchmark_snapshot": {},
@@ -47210,7 +47210,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9768.3013,
+        "nav": 9768.3009,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47265,7 +47265,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9537.2391,
+        "nav": 9537.2389,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47375,7 +47375,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9521.0823,
+        "nav": 9521.0826,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47430,7 +47430,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9377.9524,
+        "nav": 9377.9523,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47485,7 +47485,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9554.0217,
+        "nav": 9554.0219,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47540,7 +47540,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9592.6301,
+        "nav": 9592.6303,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47595,7 +47595,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9765.9038,
+        "nav": 9765.9037,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47650,7 +47650,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9720.0306,
+        "nav": 9720.0301,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47705,7 +47705,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9611.8001,
+        "nav": 9611.8003,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47815,7 +47815,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9690.3025,
+        "nav": 9690.3024,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -47980,7 +47980,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9560.4621,
+        "nav": 9560.4616,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48035,7 +48035,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9525.757,
+        "nav": 9525.7569,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48090,7 +48090,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9675.8605,
+        "nav": 9675.8604,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48145,7 +48145,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9750.2588,
+        "nav": 9750.2584,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48200,7 +48200,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9721.4153,
+        "nav": 9721.4156,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48255,7 +48255,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9736.8716,
+        "nav": 9736.8715,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48310,7 +48310,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9816.988,
+        "nav": 9816.9884,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48365,7 +48365,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9749.9547,
+        "nav": 9749.9543,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48420,7 +48420,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9706.5105,
+        "nav": 9706.5104,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48475,7 +48475,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9775.9439,
+        "nav": 9775.9438,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48585,7 +48585,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9717.7692,
+        "nav": 9717.7691,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48640,7 +48640,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9752.4411,
+        "nav": 9752.441,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48750,7 +48750,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9738.0833,
+        "nav": 9738.0832,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48860,7 +48860,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9619.9516,
+        "nav": 9619.9515,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48915,7 +48915,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9690.7224,
+        "nav": 9690.7223,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -48970,7 +48970,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9656.9385,
+        "nav": 9656.9381,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49025,7 +49025,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9536.8079,
+        "nav": 9536.8078,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49080,7 +49080,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9542.0573,
+        "nav": 9542.0569,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49135,7 +49135,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9563.7565,
+        "nav": 9563.7564,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49520,7 +49520,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9922.6369,
+        "nav": 9922.6368,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49575,7 +49575,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9905.157,
+        "nav": 9905.1572,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49630,7 +49630,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9968.7233,
+        "nav": 9968.7232,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49685,7 +49685,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9980.9755,
+        "nav": 9980.9754,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49740,7 +49740,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9951.2448,
+        "nav": 9951.245,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49795,7 +49795,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9970.9783,
+        "nav": 9970.9782,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49850,7 +49850,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 10035.3211,
+        "nav": 10035.3214,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49905,7 +49905,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 10022.6152,
+        "nav": 10022.6155,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -49960,7 +49960,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9991.5376,
+        "nav": 9991.5375,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50015,7 +50015,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9936.4591,
+        "nav": 9936.459,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50070,7 +50070,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9970.982,
+        "nav": 9970.9817,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50235,7 +50235,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9887.6304,
+        "nav": 9887.6303,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50345,7 +50345,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9915.931,
+        "nav": 9915.9313,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50400,7 +50400,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9938.5825,
+        "nav": 9938.5828,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50455,7 +50455,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9918.763,
+        "nav": 9918.7633,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50565,7 +50565,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9830.8906,
+        "nav": 9830.8909,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50675,7 +50675,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9963.3541,
+        "nav": 9963.354,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50840,7 +50840,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9810.8947,
+        "nav": 9810.895,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50895,7 +50895,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9760.9924,
+        "nav": 9760.9923,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -50950,7 +50950,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9831.5681,
+        "nav": 9831.568,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51005,7 +51005,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9802.149,
+        "nav": 9802.1489,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51060,7 +51060,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9730.8334,
+        "nav": 9730.8333,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51390,7 +51390,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9932.6985,
+        "nav": 9932.6984,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51445,7 +51445,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9929.9612,
+        "nav": 9929.9611,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51500,7 +51500,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9982.1144,
+        "nav": 9982.1143,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51555,7 +51555,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9892.1127,
+        "nav": 9892.1126,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51610,7 +51610,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9880.5667,
+        "nav": 9880.5666,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51665,7 +51665,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9865.262,
+        "nav": 9865.2619,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51720,7 +51720,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9854.8677,
+        "nav": 9854.8676,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51885,7 +51885,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 10030.352,
+        "nav": 10030.3519,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51940,7 +51940,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 10013.2341,
+        "nav": 10013.234,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -51995,7 +51995,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9969.6883,
+        "nav": 9969.6882,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52105,7 +52105,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 10016.0094,
+        "nav": 10016.0093,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52160,7 +52160,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9991.9266,
+        "nav": 9991.9265,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52325,7 +52325,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9830.0548,
+        "nav": 9830.0547,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52380,7 +52380,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9868.9442,
+        "nav": 9868.9441,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52435,7 +52435,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9892.7688,
+        "nav": 9892.7687,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52490,7 +52490,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9946.2014,
+        "nav": 9946.2013,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52545,7 +52545,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9841.6771,
+        "nav": 9841.677,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52655,7 +52655,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9824.8447,
+        "nav": 9824.8446,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52710,7 +52710,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9894.5241,
+        "nav": 9894.524,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52875,7 +52875,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9757.0162,
+        "nav": 9757.0161,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -52930,7 +52930,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9734.5272,
+        "nav": 9734.5271,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -53040,7 +53040,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9892.5113,
+        "nav": 9892.5112,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -53865,7 +53865,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9442.5668,
+        "nav": 9442.5667,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -53975,7 +53975,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9621.0477,
+        "nav": 9621.0476,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -54085,7 +54085,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9721.4259,
+        "nav": 9721.4258,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -54140,7 +54140,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9728.1148,
+        "nav": 9728.1147,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -54470,7 +54470,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9363.7738,
+        "nav": 9363.7737,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -54525,7 +54525,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9270.005,
+        "nav": 9270.0049,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -54635,7 +54635,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9239.8725,
+        "nav": 9239.8724,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -54800,7 +54800,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9681.057,
+        "nav": 9681.0569,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
@@ -54965,7 +54965,7 @@
       "portfolio_snapshot": {
         "cash": null,
         "last_rebalance_date": null,
-        "nav": 9790.8766,
+        "nav": 9790.8765,
         "peak_nav": null,
         "relative_drawdown_pct": 0.0
       },
